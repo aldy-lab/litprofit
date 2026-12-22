@@ -965,7 +965,8 @@ P["en"] = dict(
                "refrigeration equipment market, a long list of completed projects, and "
                "business partners who have stayed.",
     about_meta="%(legal)s was established in %(founded)s in Klaipeda, Lithuania. Marine "
-               "refrigeration and engine repair specialists, RINA and PRS certified.",
+               "refrigeration and engine repair specialists, RINA and PRS certified, "
+               "ISO 9001, 14001 and 45001.",
     a_spec="What we specialise in",
     a_spec_list=["Design and selection of industrial refrigeration equipment.",
                  "Modernisation and repair of refrigeration systems for fishing boats and "
@@ -986,7 +987,8 @@ P["en"] = dict(
                "on the equipment supplied.",
     a_cert="Certification and cover",
     a_cert_1="%(legal)s holds the <strong>RINA</strong> certificate, and is certified by "
-             "the <strong>Polish Register of Shipping (PRS)</strong>.",
+             "the <strong>Polish Register of Shipping (PRS)</strong>. Its management system is "
+             "certified to <strong>ISO 9001, ISO 14001 and ISO 45001</strong> by Kiwa.",
     a_cert_2="The company's civil liability is insured with <strong>Compensa Vienna "
              "Insurance Group, ADB</strong> for <strong>EUR 250,000</strong>, under "
              "insurance policy no. 230 0008143 / 2020.",
@@ -1054,20 +1056,26 @@ P["en"] = dict(
     c_scope_extra="It also approves the <strong>design</strong> of refrigeration "
                   "equipment and systems \u2014 not only their repair.",
     c_eyebrow="Certificates", c_h1="Certification and cover",
-    c_lead="Class approvals, and the liability insurance behind the work.",
-    c_meta="RINA and PRS certification, and EUR 250,000 civil liability insurance with "
+    c_lead="Class approvals, ISO certified management, and the liability insurance behind the work.",
+    c_meta="RINA and PRS certification, ISO 9001, 14001 and 45001 by Kiwa, and EUR 250,000 "
+           "civil liability insurance with "
            "Compensa Vienna Insurance Group.",
     c_what="What these cover",
     c_what_p="<strong>RINA</strong> is an Italian classification society; "
              "<strong>PRS</strong> is the Polish Register of Shipping. Certification by a "
              "class society is what lets a shipowner accept our work and documentation "
-             "without commissioning a separate inspection to verify it.",
+             "without commissioning a separate inspection to verify it. "
+             "<strong>Kiwa</strong> certifies our management system to ISO 9001 (quality), "
+             "ISO 14001 (environment) and ISO 45001 (occupational health and safety) for the "
+             "installation, repair, maintenance and modernisation of marine and industrial "
+             "refrigeration systems, and the supply of refrigeration equipment and spare parts.",
     c_ins="Insurance", c_war="Warranty",
     c_war_p="We provide a warranty on all works and equipment. All equipment and spare "
             "parts manufactured and supplied by the company comply with quality and "
             "international standards.",
     c_open="Open", c_rina_note="Italian classification society",
     c_prs_note="Polish Register of Shipping",
+    c_iso_note="Kiwa Latvia",
 
     k_eyebrow="Contacts", k_h1="Talk to us",
     k_lead="Enquiries reach people who can answer technical questions, not a call centre.",
@@ -1116,7 +1124,8 @@ P["lt"] = dict(
     about_lead="%(legal)s įkurta %(founded)s metais. Daugiau nei dešimtmetis šaldymo įrangos "
                "rinkoje, ilgas įgyvendintų projektų sąrašas ir išlikę verslo partneriai.",
     about_meta="%(legal)s įkurta %(founded)s metais Klaipėdoje. Laivų šaldymo įrangos ir "
-               "variklių remonto specialistai, RINA ir PRS sertifikuoti.",
+               "variklių remonto specialistai, RINA ir PRS sertifikuoti, "
+               "ISO 9001, 14001 ir 45001.",
     a_spec="Mūsų specializacija",
     a_spec_list=["pramoninės šaldymo įrangos projektavimas ir parinkimas;",
                  "žvejybinių laivų ir kranto įrenginių šaldymo sistemų modernizavimas ir remontas;",
@@ -1132,7 +1141,9 @@ P["lt"] = dict(
                "optimaliausią darbų kainos bei laiko sąnaudų variantą.",
     a_cert="Sertifikatai ir draudimas",
     a_cert_1="Įmonei %(legal)s suteiktas kompanijos <strong>RINA</strong> sertifikatas, taip "
-             "pat ji sertifikuota <strong>Lenkijos laivų registro (PRS)</strong>.",
+             "pat ji sertifikuota <strong>Lenkijos laivų registro (PRS)</strong>. Įmonės vadybos "
+             "sistema sertifikuota pagal <strong>ISO 9001, ISO 14001 ir ISO 45001</strong> "
+             "(Kiwa).",
     a_cert_2="Įmonės civilinė atsakomybė apdrausta kompanijoje <strong>ADB „Compensa Vienna "
              "Insurance Group“</strong> <strong>250 000,00 EUR</strong> sumai. Draudimo "
              "polisas Nr. 230 0008143 / 2020.",
@@ -1193,20 +1204,25 @@ P["lt"] = dict(
     c_scope_extra="Jis taip pat suteikia teisę <strong>projektuoti</strong> šaldymo "
                   "įrangą ir sistemas \u2014 ne tik jas remontuoti.",
     c_eyebrow="Sertifikatai", c_h1="Sertifikatai ir draudimas",
-    c_lead="Klasifikacinių bendrovių patvirtinimai ir civilinės atsakomybės draudimas.",
-    c_meta="RINA ir PRS sertifikatai bei 250 000 EUR civilinės atsakomybės draudimas "
+    c_lead="Klasifikacinių bendrovių patvirtinimai, ISO sertifikuota vadyba ir civilinės "
+           "atsakomybės draudimas.",
+    c_meta="RINA ir PRS sertifikatai, ISO 9001, 14001 ir 45001 (Kiwa) bei 250 000 EUR civilinės atsakomybės draudimas "
            "kompanijoje Compensa Vienna Insurance Group.",
     c_what="Ką jie apima",
     c_what_p="<strong>RINA</strong> — Italijos klasifikacinė bendrovė, "
              "<strong>PRS</strong> — Lenkijos laivų registras. Klasifikacinės bendrovės "
              "sertifikatas leidžia laivo savininkui priimti mūsų darbus ir dokumentus be "
-             "atskiro patikrinimo.",
+             "atskiro patikrinimo. <strong>Kiwa</strong> sertifikavo mūsų vadybos sistemą "
+             "pagal ISO 9001 (kokybė), ISO 14001 (aplinkosauga) ir ISO 45001 (darbuotojų sauga "
+             "ir sveikata) šioms veikloms: laivų ir pramoninių šaldymo sistemų montavimui, "
+             "remontui, priežiūrai ir modernizavimui, šaldymo įrangos ir atsarginių dalių tiekimui.",
     c_ins="Draudimas", c_war="Garantija",
     c_war_p="Visiems darbams ir įrangai suteikiame garantiją. Visa mūsų įmonės gaminama bei "
             "tiekiama įranga ir atsarginės dalys atitinka kokybės bei tarptautinių standartų "
             "reikalavimus.",
     c_open="Atidaryti", c_rina_note="Italijos klasifikacinė bendrovė",
     c_prs_note="Lenkijos laivų registras",
+    c_iso_note="Kiwa Latvia",
 
     k_eyebrow="Kontaktai", k_h1="Susisiekite su mumis",
     k_lead="Užklausas gauna žmonės, galintys atsakyti į techninius klausimus, o ne skambučių centras.",
@@ -1255,7 +1271,8 @@ P["ru"] = dict(
     about_lead="%(legal)s основана в %(founded)s году. Более десяти лет на рынке холодильного "
                "оборудования, длинный список реализованных проектов и оставшиеся с нами деловые партнёры.",
     about_meta="%(legal)s основана в %(founded)s году в Клайпеде, Литва. Специалисты по судовому "
-               "холодильному оборудованию и ремонту двигателей, сертифицированы RINA и PRS.",
+               "холодильному оборудованию и ремонту двигателей, сертифицированы RINA и PRS, "
+               "ISO 9001, 14001 и 45001.",
     a_spec="Наша специализация",
     a_spec_list=["проектирование и подбор промышленного холодильного оборудования;",
                  "модернизация и ремонт холодильных систем рыболовных судов и береговых установок;",
@@ -1272,7 +1289,9 @@ P["ru"] = dict(
                "заказчику оптимальный вариант по цене, срокам и поставляемому оборудованию.",
     a_cert="Сертификаты и страхование",
     a_cert_1="Компании %(legal)s выдан сертификат <strong>RINA</strong>, а также она "
-             "сертифицирована <strong>Польским регистром судоходства (PRS)</strong>.",
+             "сертифицирована <strong>Польским регистром судоходства (PRS)</strong>. Система "
+             "менеджмента компании сертифицирована по <strong>ISO 9001, ISO 14001 и ISO 45001</strong> "
+             "(Kiwa).",
     a_cert_2="Гражданская ответственность компании застрахована в <strong>ADB «Compensa Vienna "
              "Insurance Group»</strong> на сумму <strong>250 000,00 EUR</strong>. Страховой полис "
              "№ 230 0008143 / 2020.",
@@ -1332,20 +1351,25 @@ P["ru"] = dict(
     c_scope_extra="Он также даёт право на <strong>проектирование</strong> холодильного "
                   "оборудования и систем \u2014 не только на их ремонт.",
     c_eyebrow="Сертификаты", c_h1="Сертификаты и страхование",
-    c_lead="Одобрения классификационных обществ и страхование гражданской ответственности.",
-    c_meta="Сертификаты RINA и PRS и страхование гражданской ответственности на 250 000 EUR "
+    c_lead="Одобрения классификационных обществ, сертифицированная по ISO система менеджмента "
+           "и страхование гражданской ответственности.",
+    c_meta="Сертификаты RINA и PRS, ISO 9001, 14001 и 45001 (Kiwa) и страхование гражданской ответственности на 250 000 EUR "
            "в Compensa Vienna Insurance Group.",
     c_what="Что они охватывают",
     c_what_p="<strong>RINA</strong> — итальянское классификационное общество, "
              "<strong>PRS</strong> — Польский регистр судоходства. Сертификат классификационного "
              "общества позволяет судовладельцу принять наши работы и документацию без отдельной "
-             "проверки.",
+             "проверки. <strong>Kiwa</strong> сертифицировала нашу систему менеджмента по "
+             "ISO 9001 (качество), ISO 14001 (экология) и ISO 45001 (охрана труда) в области "
+             "монтажа, ремонта, обслуживания и модернизации судовых и промышленных холодильных "
+             "систем, а также поставки холодильного оборудования и запасных частей.",
     c_ins="Страхование", c_war="Гарантия",
     c_war_p="На все работы и оборудование предоставляется гарантия. Всё оборудование и запасные "
             "части, производимые и поставляемые компанией, отвечают требованиям качества и "
             "международных стандартов.",
     c_open="Открыть", c_rina_note="Итальянское классификационное общество",
     c_prs_note="Польский регистр судоходства",
+    c_iso_note="Kiwa Latvia",
 
     k_eyebrow="Контакты", k_h1="Свяжитесь с нами",
     k_lead="Запросы попадают к людям, способным ответить на технические вопросы, а не в колл-центр.",

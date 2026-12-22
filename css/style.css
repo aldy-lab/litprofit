@@ -1488,7 +1488,7 @@ a.card { position: relative; }
   text-transform: uppercase;
   color: var(--accent);
 }
-.doc-size { color: var(--muted-2); font-weight: 400; margin-left: 10px; }
+.doc-size { color: var(--muted-2); font-weight: 400; margin-left: 10px; white-space: nowrap; }
 @media (max-width: 560px) {
   .doc { grid-template-columns: 112px 1fr; }
 }

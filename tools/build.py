@@ -918,6 +918,13 @@ CERTIFICATES = [
     dict(name="PRS", file="prs-certificate.pdf", size="961 KB",
          no="TM/1703/842502/25", issued="2025-10-15", valid="2028-10-14",
          note="Polish Register of Shipping"),
+    # One certificate, three standards: Kiwa Latvia's single page lists 9001,
+    # 14001 and 45001 under one number. Its scope is refrigeration only
+    # (installation, repair, maintenance, modernisation, supply) -- the copy
+    # must not stretch it to engine or hull work.
+    dict(name="ISO 9001, 14001, 45001", key="ISO", file="kiwa-iso-certificate.pdf",
+         size="94 KB", no="2-4.3.1/917", issued="2026-12-03", valid="2029-12-02",
+         note="Kiwa Latvia"),
 ]
 
 
@@ -3213,7 +3220,7 @@ def partners():
 # CERTIFICATES
 # ============================================================
 def certificates():
-    notes = {"RINA": PT("c_rina_note"), "PRS": PT("c_prs_note")}
+    notes = {"RINA": PT("c_rina_note"), "PRS": PT("c_prs_note"), "ISO": PT("c_iso_note")}
     docs = "\n".join("""        <a class="doc" href="{href}" target="_blank" rel="noopener">
           <span class="doc-shot">
             <img src="{shot}" alt="{alt}" width="{sw}" height="{sh}" loading="lazy" decoding="async">
@@ -3233,7 +3240,7 @@ def certificates():
                        sw=img_size("assets/certs/" + c["file"].replace(".pdf", ".webp"))[0],
                        sh=img_size("assets/certs/" + c["file"].replace(".pdf", ".webp"))[1],
                        alt=attr(PT("c_shot_alt", name=c["name"])),
-                       name=c["name"], note=notes[c["name"]], size=c["size"],
+                       name=c["name"], note=notes[c.get("key", c["name"])], size=c["size"],
                        no=c["no"], issued=c["issued"], valid=c["valid"],
                        l_no=PT("c_no"), l_issued=PT("c_issued"), l_valid=PT("c_valid"),
                        open=PT("c_open")) for c in CERTIFICATES)
